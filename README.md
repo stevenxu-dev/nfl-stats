@@ -33,3 +33,4 @@ Specific Files Include:
 ## Status
 
 Currently in development
+- Teams are imported on startup and available at GET /api/teams and GET /api/teams/{abbr}. Games and player stats are next.
