@@ -8,6 +8,7 @@ import org.apache.commons.csv.CSVRecord;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.boot.CommandLineRunner;
+import org.springframework.core.annotation.Order;
 import org.springframework.core.io.ClassPathResource;
 import org.springframework.stereotype.Component;
 
@@ -18,6 +19,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 @Component
+@Order(1)
 public class TeamDataLoader implements CommandLineRunner {
     private static final Logger log = LoggerFactory.getLogger(TeamDataLoader.class);
     private final TeamRepository teamRepository;
